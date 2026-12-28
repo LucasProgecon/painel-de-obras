@@ -1,0 +1,914 @@
+{
+ "diario/ceu-beberibe-2026-12-21": {
+  "data": "2026-12-21",
+  "fonte": "Grupo de WhatsApp",
+  "itens": [
+   "Arquivos do levantamento topográfico enviados no grupo."
+  ],
+  "obra": "ceu-beberibe"
+ },
+ "diario/itapaje-2026-12-16": {
+  "data": "2026-12-16",
+  "fonte": "Diário de obra",
+  "itens": [
+   "30 m de rede assentados.",
+   "Chuva forte e interferência com a rede de água."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-17": {
+  "data": "2026-12-17",
+  "fonte": "Diário de obra",
+  "itens": [
+   "42 m de rede assentados na NS 110, Rua João da Silva Mota."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-18": {
+  "data": "2026-12-18",
+  "fonte": "Diário de obra",
+  "itens": [
+   "NS 107 finalizada.",
+   "Ligações prediais na NS 101."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-21": {
+  "data": "2026-12-21",
+  "fonte": "Diário de obra",
+  "itens": [
+   "33,3 m de rede assentados na NS 110.",
+   "Quebra-mola refeito na NS 107."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-22": {
+  "data": "2026-12-22",
+  "fonte": "Diário de obra",
+  "itens": [
+   "12 m de rede assentados na NS 110.",
+   "22,60 m² de pavimento recomposto na NS 98."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-23": {
+  "data": "2026-12-23",
+  "fonte": "Diário de obra",
+  "itens": [
+   "18 m de rede assentados na NS 111.",
+   "20 m² de pavimento recomposto na NS 98."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/itapaje-2026-12-28": {
+  "data": "2026-12-28",
+  "fonte": "Grupo de WhatsApp",
+  "itens": [
+   "18 m de rede assentados na NS 111 (3 tubos de 6 m), Rua João da Silva Mota, entre as estacas 1 e 2, em trecho de vala funda e com material duro.",
+   "Troca de material e compactação na NS 109, onde houve vazamento de água no fim de semana.",
+   "4 caixinhas concluídas na NS 102.",
+   "Registro de caçamba na NS 109.",
+   "Comunicado: sem expediente em 31/12 e 01/01, retorno em 04/01/2027."
+  ],
+  "obra": "itapaje"
+ },
+ "diario/ocara-2026-12-22": {
+  "data": "2026-12-22",
+  "fonte": "Grupo de WhatsApp",
+  "itens": [
+   "Fotos mostram a malha de aço da base do reservatório sendo montada."
+  ],
+  "obra": "ocara"
+ },
+ "diario/ocara-2026-12-23": {
+  "data": "2026-12-23",
+  "fonte": "Grupo de WhatsApp",
+  "itens": [
+   "Fotos mostram a armação da base do reservatório em andamento dentro da escavação."
+  ],
+  "obra": "ocara"
+ },
+ "obras/ceu-beberibe": {
+  "contrato": null,
+  "convenio": null,
+  "docs": [],
+  "empresa": null,
+  "grupos": [],
+  "medicoes": [],
+  "municipio": "Beberibe/CE",
+  "nome": "CEU Beberibe",
+  "ordem": 3,
+  "pontos": [],
+  "situacao": "Sem medição",
+  "valor": null
+ },
+ "obras/itapaje": {
+  "contratante": "Prefeitura Municipal de Itapajé",
+  "contrato": "25.11.2024.01-SIU",
+  "convenio": "2295/2018 FUNASA (nº 881210)",
+  "detalhe": {
+   "etapas": [
+    {
+     "acum": 22403.89,
+     "contrato": 41602.6,
+     "n": "5.1",
+     "nome": "Serviços preliminares"
+    },
+    {
+     "acum": 63307.44,
+     "contrato": 118071.22,
+     "n": "5.2",
+     "nome": "Sinalização"
+    },
+    {
+     "acum": 47909.85,
+     "contrato": 91644.2,
+     "n": "5.3",
+     "nome": "Assentamento de tubos"
+    },
+    {
+     "acum": 2198016.4,
+     "contrato": 5341190.63,
+     "n": "5.4",
+     "nome": "Movimento de terra"
+    },
+    {
+     "acum": 1418.61,
+     "contrato": 10180.5,
+     "n": "5.5",
+     "nome": "Esgotamento de valas"
+    },
+    {
+     "acum": 88790,
+     "contrato": 88790,
+     "n": "5.6",
+     "nome": "Escoramento"
+    },
+    {
+     "acum": 390390.32,
+     "contrato": 702039.8,
+     "n": "5.7",
+     "nome": "Poços de visita"
+    },
+    {
+     "acum": 0,
+     "contrato": 31841.99,
+     "n": "5.8",
+     "nome": "Cadastros"
+    },
+    {
+     "acum": 246483.48,
+     "contrato": 448587.58,
+     "n": "5.9",
+     "nome": "Pavimentação"
+    }
+   ],
+   "titulo": "Dentro da rede coletora, serviços (etapa 5)"
+  },
+  "docs": [
+   {
+    "t": "Diário de obra de agosto/2026",
+    "url": "https://drive.google.com/file/d/1lcig_CtbfmvwB_Usj-IW71jCuUhmHUjr/view"
+   }
+  ],
+  "empresa": "Sertão Construções Serviços e Locações Ltda - ME, CNPJ 21.181.254/0001-23",
+  "fisico": {
+   "medido": 8616.88,
+   "nome": "Rede coletora assentada",
+   "total": 16001,
+   "un": "m"
+  },
+  "grupos": [
+   {
+    "etapas": [
+     {
+      "acum": 633866.16,
+      "contrato": 633866.16,
+      "n": "1",
+      "nome": "Administração local"
+     },
+     {
+      "acum": 14304.52,
+      "contrato": 72203.56,
+      "n": "2",
+      "nome": "Instalação da obra"
+     }
+    ],
+    "nome": "Geral"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 1676902.35,
+      "contrato": 3773563.68,
+      "n": "3",
+      "nome": "Ligação predial, serviços"
+     },
+     {
+      "acum": 218082.2,
+      "contrato": 329322.52,
+      "n": "4",
+      "nome": "Ligação predial, material"
+     }
+    ],
+    "nome": "Ligações prediais"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 3058719.99,
+      "contrato": 6873948.52,
+      "n": "5",
+      "nome": "Rede coletora, serviços"
+     },
+     {
+      "acum": 969192.96,
+      "contrato": 2002113.66,
+      "n": "6",
+      "nome": "Rede coletora, material"
+     }
+    ],
+    "nome": "Rede coletora"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 0,
+      "contrato": 277107.24,
+      "n": "7",
+      "nome": "Estação elevatória, serviços"
+     },
+     {
+      "acum": 0,
+      "contrato": 812239.99,
+      "n": "8",
+      "nome": "Estação elevatória, material"
+     }
+    ],
+    "nome": "Estação elevatória EE3"
+   }
+  ],
+  "inicio": "2025-05-01",
+  "licitacao": "Concorrência Pública 06.12.2022.01-CC",
+  "medicoes": [
+   {
+    "acum": 1503768.78,
+    "bm": "https://drive.google.com/file/d/1MTmAymJtlzLJp7iW0D2pMfUWdS5fcV5K/view",
+    "fim": "2025-06-30",
+    "ini": "2025-05-15",
+    "mc": "",
+    "n": "01",
+    "nota": "",
+    "pct": 10.18,
+    "pctAcum": 10.18,
+    "valor": 1503768.78
+   },
+   {
+    "acum": 2018547.34,
+    "bm": "https://drive.google.com/file/d/17v5UihyPcFyL8v0YUB6kfxG_KWYJbikj/view",
+    "fim": "2025-07-31",
+    "ini": "2025-07-01",
+    "mc": "https://drive.google.com/file/d/1x2QfeVV_l3zjvZoNEwngSb2u-LoWFmHT/view",
+    "n": "02",
+    "nota": "",
+    "pct": 3.48,
+    "pctAcum": 13.66,
+    "valor": 514778.56
+   },
+   {
+    "acum": 2453687.52,
+    "bm": "https://drive.google.com/file/d/1t_9LBEKLmIRvkvk88FwDU08R_ZoFUWTB/view",
+    "fim": "2025-08-31",
+    "ini": "2025-08-01",
+    "mc": "https://drive.google.com/file/d/1Er3auZGW1wvb5npJQnc7mgPryksIee85/view",
+    "n": "03",
+    "nota": "",
+    "pct": 2.95,
+    "pctAcum": 16.61,
+    "valor": 435140.17
+   },
+   {
+    "acum": 2954023.28,
+    "bm": "https://drive.google.com/file/d/1IROkoKRi-eZhsnSkn6OUkI4Uu90Y3bLF/view",
+    "fim": "2025-09-30",
+    "ini": "2025-09-01",
+    "mc": "https://drive.google.com/file/d/1zgCSPuQMnwwDWit3HRvfezaqNV_dQ834/view",
+    "n": "04",
+    "nota": "",
+    "pct": 3.39,
+    "pctAcum": 19.99,
+    "valor": 500335.76
+   },
+   {
+    "acum": 5821066.94,
+    "bm": "",
+    "fim": "2026-07-31",
+    "ini": "2025-10-01",
+    "mc": "",
+    "n": "05",
+    "nota": "Valor calculado pela diferença entre os acumulados da 4ª e da 6ª medição.",
+    "pct": 19.41,
+    "pctAcum": 39.4,
+    "valor": 2867043.66
+   },
+   {
+    "acum": 5910781.54,
+    "bm": "https://drive.google.com/file/d/14PD_45leqH-9OwrJSJJ9nwRA9_sWKPCU/view",
+    "fim": "2026-08-31",
+    "ini": "2026-08-01",
+    "mc": "https://drive.google.com/file/d/1lM7D4YGGMkFcgb1Tc1uo-G412DftJ5Zg/view",
+    "n": "06",
+    "nota": "",
+    "pct": 0.61,
+    "pctAcum": 40.01,
+    "valor": 89714.6
+   },
+   {
+    "acum": 6085443.05,
+    "bm": "",
+    "fim": "2026-09-30",
+    "ini": "2026-09-01",
+    "mc": "",
+    "n": "set",
+    "nota": "Diferença entre o acumulado da 6ª medição e o acumulado anterior da 7ª, que é a referência.",
+    "pct": 1.18,
+    "pctAcum": 41.19,
+    "valor": 174661.51
+   },
+   {
+    "acum": 6571068.15,
+    "bm": "pdf/itapaje-7a-medicao.pdf",
+    "fim": "2026-11-30",
+    "ini": "2026-10-01",
+    "mc": "",
+    "n": "07",
+    "nota": "",
+    "pct": 3.29,
+    "pctAcum": 44.48,
+    "valor": 485625.1
+   }
+  ],
+  "municipio": "Itapajé/CE",
+  "nome": "SES Itapajé",
+  "objeto": "Execução da 2ª etapa do sistema de esgotamento sanitário da sede",
+  "ordem": 2,
+  "pontos": [
+   {
+    "fonte": "",
+    "nivel": "critico",
+    "texto": "A etapa está 100% medida com a obra em 44,48%. Não há saldo contratual para a administração do restante da obra.",
+    "titulo": "Administração local esgotada"
+   },
+   {
+    "fonte": "",
+    "nivel": "critico",
+    "texto": "São R$ 1.089.347,23 em serviços e materiais, com 0% medido.",
+    "titulo": "Estação elevatória EE3 não iniciada"
+   },
+   {
+    "fonte": "",
+    "nivel": "critico",
+    "texto": "O item está 100% medido. A planilha da 7ª medição lista mais R$ 18.311,58 de escoramento executado sem saldo contratual, que dependem de aditivo.",
+    "titulo": "Escoramento executado acima do contrato"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "Os registros de campo somam 423 m de rede assentados até 28/12, depois do fechamento da 7ª medição.",
+    "titulo": "Produção de dezembro ainda não medida"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "Os diários de dezembro registram pedregulho, rede de água e chuva reduzindo a produção. Em 28/12 o grupo relata vala mais funda e material duro na NS 111.",
+    "titulo": "Material duro e interferências nas valas"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "Um ônibus caiu na vala da NS 107 em 08/12. A vala foi fechada no mesmo dia.",
+    "titulo": "Segurança e sinalização"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "O processo na SEMACE foi aberto em 23/01/2026 e recebeu lista de pendências em 13/04. O desfecho não foi localizado.",
+    "titulo": "Licença ambiental em regularização"
+   }
+  ],
+  "previsto": [
+   {
+    "fim": "2025-05-31",
+    "pct": 0.83
+   },
+   {
+    "fim": "2025-06-30",
+    "pct": 7.18
+   },
+   {
+    "fim": "2025-07-31",
+    "pct": 16.31
+   },
+   {
+    "fim": "2025-08-31",
+    "pct": 26.91
+   },
+   {
+    "fim": "2025-09-30",
+    "pct": 36.78
+   },
+   {
+    "fim": "2025-10-31",
+    "pct": 46.64
+   },
+   {
+    "fim": "2025-11-30",
+    "pct": 56.51
+   },
+   {
+    "fim": "2025-12-31",
+    "pct": 66.37
+   },
+   {
+    "fim": "2026-01-31",
+    "pct": 76.24
+   },
+   {
+    "fim": "2026-02-28",
+    "pct": 86.11
+   },
+   {
+    "fim": "2026-03-31",
+    "pct": 96.06
+   },
+   {
+    "fim": "2026-04-30",
+    "pct": 100
+   }
+  ],
+  "termino": "2027-11-25",
+  "terminoNota": "Prazo do 2º aditivo.",
+  "valor": 14774365.33
+ },
+ "obras/ocara": {
+  "contratante": "Prefeitura Municipal de Ocara",
+  "contrato": "2026060801",
+  "convenio": null,
+  "docs": [
+   {
+    "t": "Relatório fotográfico da 5ª medição",
+    "url": "https://drive.google.com/file/d/1_wc3G5mEVNRNgLEA-7ieZ_46kUTgmIrm/view"
+   },
+   {
+    "t": "Diário de obra da 5ª medição",
+    "url": "https://drive.google.com/file/d/1tQ3hCCexElZGBKXLD0tgL_misgGD8rpH/view"
+   }
+  ],
+  "empresa": "Real Serviços Ltda",
+  "grupos": [
+   {
+    "etapas": [
+     {
+      "acum": 107528.02,
+      "contrato": 179642.84,
+      "n": "1",
+      "nome": "Instalação da obra e administração"
+     }
+    ],
+    "nome": "Geral"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 0,
+      "contrato": 1188.64,
+      "n": "2",
+      "nome": "Injetamento em rede existente, serviços"
+     },
+     {
+      "acum": 6786.81,
+      "contrato": 6786.81,
+      "n": "3",
+      "nome": "Injetamento em rede existente, material"
+     },
+     {
+      "acum": 99476.26,
+      "contrato": 99476.26,
+      "n": "4",
+      "nome": "Adutora de água bruta DN 50, serviços"
+     },
+     {
+      "acum": 141206.12,
+      "contrato": 141206.12,
+      "n": "5",
+      "nome": "Adutora de água bruta DN 50, material"
+     },
+     {
+      "acum": 528,
+      "contrato": 30690.63,
+      "n": "6",
+      "nome": "Estação elevatória de água tratada, serviços"
+     },
+     {
+      "acum": 25494.9,
+      "contrato": 25494.9,
+      "n": "7",
+      "nome": "Estação elevatória de água tratada, material"
+     },
+     {
+      "acum": 6948.8,
+      "contrato": 34172.27,
+      "n": "8",
+      "nome": "Reservatório apoiado 25 m³"
+     },
+     {
+      "acum": 4287.68,
+      "contrato": 4287.68,
+      "n": "9",
+      "nome": "Desinfecção, serviços e material"
+     },
+     {
+      "acum": 31909.39,
+      "contrato": 107539.47,
+      "n": "10",
+      "nome": "Reservatório elevado 25 m³, serviços"
+     },
+     {
+      "acum": 5564.04,
+      "contrato": 5680.06,
+      "n": "11",
+      "nome": "Reservatório elevado 25 m³, material"
+     },
+     {
+      "acum": 90779.69,
+      "contrato": 91164.11,
+      "n": "12",
+      "nome": "Rede de distribuição DN 50, serviços"
+     },
+     {
+      "acum": 94895.92,
+      "contrato": 94895.92,
+      "n": "13",
+      "nome": "Rede de distribuição DN 50, material"
+     },
+     {
+      "acum": 0,
+      "contrato": 420.05,
+      "n": "14",
+      "nome": "Rede de distribuição DN 75, serviços"
+     },
+     {
+      "acum": 1053.05,
+      "contrato": 1053.05,
+      "n": "15",
+      "nome": "Rede de distribuição DN 75, material"
+     },
+     {
+      "acum": 41185.76,
+      "contrato": 43926.81,
+      "n": "16",
+      "nome": "Ligações prediais, serviços"
+     },
+     {
+      "acum": 37287.26,
+      "contrato": 37287.26,
+      "n": "17",
+      "nome": "Ligações prediais, material"
+     }
+    ],
+    "nome": "Asneiras e Assentamento Novas Vidas"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 6135.3,
+      "contrato": 6135.3,
+      "n": "18",
+      "nome": "Captação e injetamento na rede, serviços"
+     },
+     {
+      "acum": 2529.48,
+      "contrato": 2529.48,
+      "n": "19",
+      "nome": "Captação e injetamento na rede, material"
+     },
+     {
+      "acum": 76585.39,
+      "contrato": 76585.39,
+      "n": "20",
+      "nome": "Rede de distribuição DN 50, serviços"
+     },
+     {
+      "acum": 88096.97,
+      "contrato": 88096.97,
+      "n": "21",
+      "nome": "Rede de distribuição DN 50, material"
+     },
+     {
+      "acum": 148.78,
+      "contrato": 148.78,
+      "n": "22",
+      "nome": "Rede de distribuição DN 75, serviços"
+     },
+     {
+      "acum": 496.08,
+      "contrato": 496.08,
+      "n": "23",
+      "nome": "Rede de distribuição DN 75, material"
+     },
+     {
+      "acum": 7956.34,
+      "contrato": 7956.34,
+      "n": "24",
+      "nome": "Ligações prediais, serviços"
+     },
+     {
+      "acum": 6285.41,
+      "contrato": 6285.41,
+      "n": "25",
+      "nome": "Ligações prediais, material"
+     }
+    ],
+    "nome": "Açude Novo"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 1828.08,
+      "contrato": 3893.87,
+      "n": "26",
+      "nome": "Injetamento em rede, serviços e material"
+     },
+     {
+      "acum": 0,
+      "contrato": 49935.4,
+      "n": "27",
+      "nome": "Estação elevatória de água tratada, serviços"
+     },
+     {
+      "acum": 27584.25,
+      "contrato": 27584.25,
+      "n": "28",
+      "nome": "Estação elevatória de água tratada, material"
+     },
+     {
+      "acum": 2704.92,
+      "contrato": 3621.59,
+      "n": "29",
+      "nome": "Adutora de água tratada DN 100"
+     },
+     {
+      "acum": 37424.58,
+      "contrato": 126695.27,
+      "n": "30",
+      "nome": "Reservatório elevado 45 m³, serviços"
+     },
+     {
+      "acum": 21665.03,
+      "contrato": 21665.03,
+      "n": "31",
+      "nome": "Reservatório elevado 45 m³, material"
+     },
+     {
+      "acum": 5785.97,
+      "contrato": 8059.8,
+      "n": "32",
+      "nome": "Macromedição, serviços e material"
+     }
+    ],
+    "nome": "Assentamento Córrego do Facó"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 0,
+      "contrato": 1330.2,
+      "n": "33",
+      "nome": "Injetamento em adutora, serviços"
+     },
+     {
+      "acum": 3642.21,
+      "contrato": 3642.21,
+      "n": "34",
+      "nome": "Injetamento em adutora, material"
+     },
+     {
+      "acum": 4312.12,
+      "contrato": 4312.12,
+      "n": "35",
+      "nome": "Tratamento, serviços e material"
+     },
+     {
+      "acum": 38557.16,
+      "contrato": 129966.42,
+      "n": "36",
+      "nome": "Reservatório elevado 45 m³, serviços"
+     },
+     {
+      "acum": 24886.31,
+      "contrato": 24886.31,
+      "n": "37",
+      "nome": "Reservatório elevado 45 m³, material"
+     },
+     {
+      "acum": 0,
+      "contrato": 139.82,
+      "n": "38",
+      "nome": "Rede de distribuição DN 100, serviços"
+     },
+     {
+      "acum": 1095.98,
+      "contrato": 1095.98,
+      "n": "39",
+      "nome": "Rede de distribuição DN 100, material"
+     }
+    ],
+    "nome": "Mocoré dos Cosmes"
+   },
+   {
+    "etapas": [
+     {
+      "acum": 0,
+      "contrato": 47580.72,
+      "n": "40",
+      "nome": "Projeto executivo e as built"
+     }
+    ],
+    "nome": "Encerramento"
+   }
+  ],
+  "inicio": "2026-06-08",
+  "licitacao": "Concorrência Eletrônica 006/2026 CE",
+  "medicoes": [
+   {
+    "acum": 465605.07,
+    "bm": "https://drive.google.com/file/d/1dwiejalf_o3i2ZufgSw4YvHF9CWvYY65/view",
+    "fim": "2026-06-24",
+    "ini": "2026-06-08",
+    "mc": "https://drive.google.com/file/d/1b-s6Mw2Ni0cj7Gqr-2cYWD8zkH3uIKg5/view",
+    "n": "01",
+    "nota": "",
+    "pct": 30.09,
+    "pctAcum": 30.09,
+    "valor": 465605.07
+   },
+   {
+    "acum": 833015.12,
+    "bm": "https://drive.google.com/file/d/1DALRbXQtOY4k-wafA9poF1rb75Fab1Hx/view",
+    "fim": "2026-08-15",
+    "ini": "2026-06-24",
+    "mc": "https://drive.google.com/file/d/1XDyTeJ_SMsePHoi8Kgmh7X0zBb_FhYty/view",
+    "n": "02",
+    "nota": "",
+    "pct": 23.74,
+    "pctAcum": 53.83,
+    "valor": 367410.05
+   },
+   {
+    "acum": 900793.36,
+    "bm": "https://drive.google.com/file/d/1XB9HhH-7x28Jtw3ZMtvzzb3WFeCKLK6a/view",
+    "fim": "2026-08-31",
+    "ini": "2026-08-16",
+    "mc": "https://drive.google.com/file/d/1opkoghFP87sB1H7q7gNQbvHgehu1T3nU/view",
+    "n": "03",
+    "nota": "",
+    "pct": 4.38,
+    "pctAcum": 58.21,
+    "valor": 67778.24
+   },
+   {
+    "acum": 1000943.03,
+    "bm": "https://drive.google.com/file/d/1_oGu7lCNLbuvXaQbi5KVZ-HQZdJvhN7x/view",
+    "fim": "2026-09-30",
+    "ini": "2026-09-01",
+    "mc": "https://drive.google.com/file/d/12pFSlx24QL9Y1sZHQbm47NZnsFtBk3PR/view",
+    "n": "04",
+    "nota": "",
+    "pct": 6.47,
+    "pctAcum": 64.68,
+    "valor": 100149.71
+   },
+   {
+    "acum": 1052652.06,
+    "bm": "https://drive.google.com/file/d/1C3_5VXBi1SsVZdpWTV8C0s3srFZ1aQ0F/view",
+    "fim": "2026-11-30",
+    "ini": "2026-10-01",
+    "mc": "https://drive.google.com/file/d/1_F5ys3gmfy6QIsiieps4yWz5Ty4e5rYW/view",
+    "n": "05",
+    "nota": "",
+    "pct": 3.34,
+    "pctAcum": 68.02,
+    "valor": 51709.02
+   }
+  ],
+  "municipio": "Ocara/CE",
+  "nome": "SAA Ocara",
+  "objeto": "Implantação e melhorias operacionais de sistemas de abastecimento de água em comunidades rurais",
+  "ordem": 1,
+  "pontos": [
+   {
+    "fonte": "https://drive.google.com/file/d/1tQ3hCCexElZGBKXLD0tgL_misgGD8rpH/view",
+    "nivel": "critico",
+    "texto": "Outubro e novembro somaram 3,34% do contrato, contra 23,74% na 2ª medição. O diário registra a obra sem atividades de 01 a 18/11.",
+    "titulo": "Ritmo caiu nas últimas medições"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "Os três reservatórios elevados e o apoiado somam R$ 283,5 mil a executar em serviços, mais da metade do saldo. A armação da base estava em andamento em 23/12.",
+    "titulo": "Saldo concentrado nos reservatórios"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "O material das duas estações elevatórias está 100% medido, mas os serviços têm R$ 80,1 mil a executar.",
+    "titulo": "Elevatórias com serviços quase parados"
+   },
+   {
+    "fonte": "",
+    "nivel": "atencao",
+    "texto": "O cronograma da empresa previa 84,7% até novembro e a medição chegou a 68,02%. O cronograma usa a contagem de itens, não o valor, então a comparação é aproximada.",
+    "titulo": "Abaixo do cronograma de julho"
+   }
+  ],
+  "termino": "2027-06-08",
+  "terminoNota": "Prazo do 1º aditivo.",
+  "valor": 1547555.62
+ },
+ "obras/ubs-pacatuba": {
+  "contrapartida": 55783.34,
+  "contratante": "Prefeitura Municipal de Pacatuba",
+  "contrato": "09130326001",
+  "convenio": null,
+  "docs": [
+   {
+    "t": "Projeto Básico e memória de cálculo",
+    "url": "https://drive.google.com/file/d/14j3W-kLAsQyTplPl1vAMfiKWaYT3xQXz/view"
+   },
+   {
+    "t": "Especificações técnicas",
+    "url": "https://drive.google.com/file/d/1VLdBrfr4H7yHhJEsa-s_3-hHKiPRamQS/view"
+   },
+   {
+    "t": "Orçamento e fiscalização da obra",
+    "url": "https://drive.google.com/file/d/1ao2L0Cy_CaKKmnlMwGqBlkWh10orTER0/view"
+   }
+  ],
+  "empresa": "Sertão Construções Serviços e Locações Ltda - ME, CNPJ 21.181.254/0001-23",
+  "grupos": [],
+  "licitacao": "Concorrência eletrônica (Projeto Básico de 15/10/2025)",
+  "medicoes": [],
+  "municipio": "Pacatuba/CE",
+  "nome": "UBS Pacatuba",
+  "objeto": "Construção da Unidade Básica de Saúde Padrão 1, bairro Timbozinho",
+  "ordem": 4,
+  "pontos": [],
+  "prazoPrevisto": "150 dias corridos, segundo o Projeto Básico",
+  "programa": "Requalifica UBS",
+  "proposta": "09664.0820001/22-002",
+  "repasse": 953000,
+  "repasseData": "2026-12-21",
+  "situacao": "A iniciar",
+  "valor": 1008783.34
+ },
+ "painel/coleta": {
+  "em": "2026-12-28T18:29",
+  "status": "ok",
+  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe lidos. Só Itapajé teve registro de campo novo. Nenhum grupo da UBS Pacatuba foi encontrado."
+ },
+ "producao/itapaje-2026-09": {
+  "mes": "2026-09",
+  "obra": "itapaje",
+  "valor": 160.09
+ },
+ "producao/itapaje-2026-10": {
+  "mes": "2026-10",
+  "obra": "itapaje",
+  "valor": 454.1
+ },
+ "producao/itapaje-2026-11": {
+  "mes": "2026-11",
+  "obra": "itapaje",
+  "valor": 770.2
+ },
+ "producao/itapaje-2026-12": {
+  "dias": {
+   "01": 48,
+   "02": 26.7,
+   "07": 42,
+   "08": 24,
+   "09": 69,
+   "10": 42,
+   "15": 18,
+   "16": 30,
+   "17": 42,
+   "21": 33.3,
+   "22": 12,
+   "23": 18,
+   "28": 18
+  },
+  "mes": "2026-12",
+  "obra": "itapaje",
+  "valor": 423
+ }
+}
