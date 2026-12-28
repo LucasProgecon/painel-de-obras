@@ -188,7 +188,7 @@ function torres(os){const b=chart((b,W)=>{const n=os.length,cw=Math.max(W/n,70),
   k.append(s('path',{class:'casca',d:`M${x-a} ${y1}L${x} ${y1-A}L${x+a} ${y1}V${by}L${x} ${by+A}L${x-a} ${by}ZM${x-a} ${y1}L${x} ${y1+A}L${x+a} ${y1}M${x} ${y1+A}V${by+A}`,fill:'none',stroke:Ka,'stroke-width':1.6,'stroke-dasharray':dash,'stroke-linejoin':'round'}));
   if(c&&c.pe>0)enche.push(t=>{const y=by-Hx*Math.min(c.pe,100)/100*t;f.replaceChildren(s('polygon',{points:esq(by,y),fill:Kb}),s('polygon',{points:dir(by,y),fill:K}),s('polygon',{points:top(y),fill:Ka}))});
   k.append(s('text',{class:c?'n':'o',x,y:y1-A-12,'text-anchor':'middle',style:c&&cw<110?'font-size:17px':null},c?nf(c.pe,c.pe>0?1:0)+'%':cw<110?'–':semMed(o)));
-  const p=o.nome.split(' '),q=[p[0],p.slice(1).join(' ')];q.forEach((t,j)=>k.append(s('text',{class:'o',x,y:by+A+34+j*18,'text-anchor':'middle'},t)))});
+  const p=o.nome.split(' '),q=[p[0],p.slice(1).join(' ')];q.forEach((t,j)=>k.append(s('text',{class:'o',x,y:by+A+34+j*18,'text-anchor':'middle',style:`fill:${Ka}`+(cw<90?';font-size:12.5px':'')},t.toLocaleUpperCase('pt-BR'))))});
  ini=ini||performance.now();const passo=()=>{const t=RM?1:Math.min(1,(performance.now()-ini)/900),e=1-(1-t)**3;enche.forEach(f=>f(e));if(t<1&&g.isConnected)requestAnimationFrame(passo)};passo()});b.classList.add('torres');return b}
 function linha(ct){const l=ct.map(o=>[o,prev(o)]).filter(x=>x[1]);if(!l.length)return null;const a=hoje(),z=Math.max(...l.flatMap(([o,p])=>[p.geral.t,p.rec.t,o.termino?T(o.termino):0]))+2*MM,X=t=>Math.max(0,Math.min(100,(t-a)/(z-a)*100));
  const an=[];for(let y=new Date(a).getUTCFullYear()+1;Date.UTC(y,0,1)<z;y++)an.push(y);
