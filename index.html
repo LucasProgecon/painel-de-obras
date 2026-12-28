@@ -11,18 +11,19 @@
 :root{color-scheme:dark;--rail:#05191f;--bg:#08222a;--card:#0d2d36;--alto:#143d48;--ink:#ecf8f8;--mut:#a3c4c9;--line:#1f4a55;--track:#235360;--link:#7fdcea;
 --s1:#14a3b8;--s1a:#3cc7da;--s1b:#0c7485;--s2:#e6703c;--s3:#b07fe8;--crit:#ffb199;--critbg:#54291d;--warn:#f1cd78;--warnbg:#43391a}
 *{box-sizing:border-box}
-html{scroll-padding-top:130px;scrollbar-color:var(--track) var(--bg)}
+html{scroll-padding-top:154px;scrollbar-color:var(--track) var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.big,.kpis dd,.marca{font-family:Sora,Inter,sans-serif;font-weight:600}
 h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
 h1{font-size:clamp(1.9rem,3.2vw,2.9rem);line-height:1.08;letter-spacing:-.02em}h2{font-size:1.2rem}h3{font-size:1rem}
 p{margin:0}a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--s1a);outline-offset:2px;border-radius:6px}
-.topo{--h:112px;position:sticky;top:0;z-index:5;height:var(--h);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(16px,2.4vw,32px);border-bottom:1px solid #2b6270;background:linear-gradient(#ffffff0a 1px,transparent 1px) 0 -1px/28px 28px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) -1px 0/28px 28px,linear-gradient(90deg,#05191f,#0b303b 55%,#14505f);box-shadow:0 6px 20px #0006}
-.logos{display:flex;align-items:center;gap:clamp(14px,2vw,28px);height:100%}.logos img{display:block;height:92px;width:auto}.logos .real{height:76px}.logos i{width:2px;height:60px;background:#ffffff59;border-radius:2px}
+.topo{--h:136px;position:sticky;top:0;z-index:5;height:var(--h);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(16px,2.4vw,32px);border-bottom:1px solid #2b6270;background:linear-gradient(#ffffff0a 1px,transparent 1px) 0 -1px/28px 28px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) -1px 0/28px 28px,linear-gradient(90deg,#05191f,#0b303b 55%,#14505f);box-shadow:0 6px 20px #0006}
+.logos{display:flex;flex-direction:column;justify-content:center;height:100%;text-decoration:none}.logos .par{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.logos .gr{display:flex;align-items:center;gap:12px;font:600 17px/20px Sora,sans-serif;letter-spacing:.32em;color:var(--ink);margin-bottom:3px}.logos .gr::before,.logos .gr::after{content:"";flex:1;height:9px;margin-top:9px;border-top:2px solid #ffffff8c}.logos .gr::before{border-left:2px solid #ffffff8c;border-top-left-radius:6px}.logos .gr::after{border-right:2px solid #ffffff8c;border-top-right-radius:6px;margin-left:-.32em}.logos img{display:block;height:92px;width:auto}.logos .real{height:76px}.logos i{width:2px;height:60px;background:#ffffff59;border-radius:2px}
 .app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:calc(100vh - 112px)}
 .bar{background:var(--rail);border-right:1px solid var(--line);padding:22px 14px}
-.bar .in{position:sticky;top:134px}
+.bar .in{position:sticky;top:158px}
 .marca{font-size:1.35rem;color:var(--ink);text-decoration:none;min-height:44px;display:flex;align-items:center;gap:10px;flex:none}
 .marca svg{width:32px;height:32px;flex:none}
 nav a{text-decoration:none;min-height:44px;display:flex;align-items:center;font-weight:500;white-space:nowrap}
@@ -79,7 +80,7 @@ td a{display:inline-block;padding:4px 0}td .obra{padding:0}td.cv,th.cv{padding-l
 footer{color:var(--mut);font-size:.9rem;margin-top:28px;max-width:80ch}
 .est{padding:48px 0;color:var(--mut)}
 @media(max-width:1120px){.app{display:block}.bar{border:0;border-bottom:1px solid var(--line);padding:8px 16px}.bar .in{position:static}.bar nav{display:flex;overflow-x:auto}.bar nav a{flex:none}}
-@media(max-width:700px){.topo{--h:76px;justify-content:center}.logos img{height:62px}.logos .real{height:50px}.logos i{height:40px}.topo .marca{display:none}html{scroll-padding-top:90px}}
+@media(max-width:700px){.topo{--h:92px;justify-content:center}.logos .gr{font-size:14px;line-height:16px;margin-bottom:2px}.logos img{height:58px}.logos .real{height:47px}.logos i{height:40px}.topo .marca{display:none}html{scroll-padding-top:106px}}
 @media(max-width:860px){.hero .top,.grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:1fr 1fr}.kpis>div:nth-child(3){border-left:0}.kpis>div:nth-child(n+3){border-top:1px solid var(--line)}.prev,.duas{grid-template-columns:minmax(0,1fr)}
 .hero.ob .top{grid-template-columns:minmax(0,1fr) 150px;gap:14px}.anel{width:150px}
 .stack thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.stack tr{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;padding:16px 0;border-bottom:1px solid var(--line)}.stack tr:last-child{border:0}.stack td,.stack td.cv{border:0;padding:0;text-align:left;white-space:normal;min-width:0}.stack td:first-child,.stack .w{grid-column:1/-1}.stack td[data-l]::before{content:attr(data-l);display:block;color:var(--mut);font-size:.85rem}}
@@ -87,7 +88,7 @@ footer{color:var(--mut);font-size:.9rem;margin-top:28px;max-width:80ch}
 </style>
 </head>
 <body>
-<div class="topo"><a class="logos" href="#geral" aria-label="Sertão Construtora e Real Serviços, ir para a visão geral"><img src="logo-sertao.webp" alt="Sertão Construtora"><i></i><img class="real" src="logo-real.webp" alt="Real Serviços Eireli"></a><a class="marca" href="#geral"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 24 7 13 13 2 7Z" fill="#3cc7da"/><path d="M2 9.5 12 15v10L2 19.500Z" fill="#0c7485"/><path d="M24 9.500 14 15v10l10-5.500Z" fill="#14a3b8"/></svg>Painel de Obras</a></div>
+<div class="topo"><a class="logos" href="#geral" aria-label="Grupo Sertão Construtora e Real Serviços, ir para a visão geral"><span class="gr">GRUPO</span><span class="par"><img src="logo-sertao.webp" alt="Sertão Construtora"><i></i><img class="real" src="logo-real.webp" alt="Real Serviços Eireli"></span></a><a class="marca" href="#geral"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 24 7 13 13 2 7Z" fill="#3cc7da"/><path d="M2 9.5 12 15v10L2 19.500Z" fill="#0c7485"/><path d="M24 9.500 14 15v10l10-5.500Z" fill="#14a3b8"/></svg>Painel de Obras</a></div>
 <div class="app"><header class="bar"><div class="in"><nav id="menu" aria-label="Obras"></nav></div></header>
 <main id="app"><p class="est">Carregando os dados das obras...</p></main></div>
 <script>
