@@ -74,6 +74,20 @@
   ],
   "obra": "itapaje"
  },
+ "diario/itapaje-2026-12-29": {
+  "data": "2026-12-29",
+  "fonte": "Diário de obra e checklist do grupo de WhatsApp",
+  "itens": [
+   "18 m de rede assentados na NS 111 (3 tubos de 6 m), Rua João da Silva Mota, entre as estacas 2 e 2+15, em vala normal.",
+   "18 m de reaterro e compactação na NS 111.",
+   "Reforço do aterro da vala na NS 95 com o material que sobrou do trecho.",
+   "4 caixinhas concluídas na NS 102.",
+   "Equipe de 12 pessoas, com caçamba e retroescavadeira. Tempo de sol, sem paradas.",
+   "Material pedido para 30/12: 1 saco de cimento, meio metro de areia, 2 bases de concreto, 2 manilhas de 1 m x 1 m, 2 tampas excêntricas e 2 tampões de ferro.",
+   "Previsto para 30/12: acabamento de caixinhas na NS 102, PS-74 na NS 111 e PV-204 na NS 110."
+  ],
+  "obra": "itapaje"
+ },
  "diario/ocara-2026-12-22": {
   "data": "2026-12-22",
   "fonte": "Grupo de WhatsApp",
@@ -376,7 +390,7 @@
    {
     "fonte": "",
     "nivel": "atencao",
-    "texto": "Os registros de campo somam 423 m de rede assentados até 28/12, depois do fechamento da 7ª medição.",
+    "texto": "Os registros de campo somam 441 m de rede assentados até 29/12, depois do fechamento da 7ª medição.",
     "titulo": "Produção de dezembro ainda não medida"
    },
    {
@@ -874,9 +888,9 @@
   "valor": 1008783.34
  },
  "painel/coleta": {
-  "em": "2026-12-28T21:10",
+  "em": "2026-12-29T21:12",
   "status": "ok",
-  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe verificados, sem registro de campo novo desde as 18:29. O diário de obra de Itapajé no Drive confirma 423 m de rede em dezembro. Nenhum grupo da UBS Pacatuba foi encontrado."
+  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe verificados. Só Itapajé teve registro de campo novo, com o checklist diário preenchido. Nenhum grupo da UBS Pacatuba foi encontrado."
  },
  "producao/itapaje-2026-09": {
   "mes": "2026-09",
@@ -907,10 +921,11 @@
    "21": 33.3,
    "22": 12,
    "23": 18,
-   "28": 18
+   "28": 18,
+   "29": 18
   },
   "mes": "2026-12",
   "obra": "itapaje",
-  "valor": 423
+  "valor": 441
  }
 }
