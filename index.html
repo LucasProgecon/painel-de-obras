@@ -252,7 +252,7 @@ function render(){graf.length=0;
  const r=decodeURIComponent(location.hash.slice(1));let o=S.obras.find(x=>r===x.id||Object.keys(SEC).some(k=>r===x.id+'-'+k)),sec=o&&r.slice(o.id.length+1)||'resumo';
  menu.replaceChildren(...[['geral','Visão geral'],...S.obras.map(x=>[x.id,x.nome])].map(([i,n])=>h('a',{href:'#'+i,'aria-current':(o?o.id:'geral')===i?'page':null},n,(y=>y&&h('small',null,nf(calc(y)?.pe||0,0)+'%'))(S.obras.find(y=>y.id===i)))));
  const k=S.coleta;app.replaceChildren(...[o?obra(o,sec):geral(),h('footer',null,k?`Última leitura de campo em ${dt(k.em.slice(0,10))}${k.em.length>10?' às '+k.em.slice(11,16):''}. ${k.texto} `:'','Valores financeiros vêm dos boletins de medição e só mudam com um novo boletim. Os registros de campo vêm dos grupos de WhatsApp e dos diários de obra.')].flat(9).filter(Boolean));
- desenha();menu.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});app.querySelector('.tabs [aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+ desenha();for(const a of [menu.querySelector('[aria-current]'),app.querySelector('.tabs [aria-current]')]){const p=a?.parentElement;if(p){const x=a.getBoundingClientRect(),y=p.getBoundingClientRect();if(x.right>y.right)p.scrollLeft+=x.right-y.right+12;else if(x.left<y.left)p.scrollLeft-=y.left-x.left+12}}
  if(rota0!==r){if(rota0!==null&&(!o||!rota0.startsWith(o.id)))scrollTo(0,0);rota0=r}}
 addEventListener('hashchange',render);let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;desenha()}});
 (async()=>{const lim=setTimeout(()=>{if(!S.obras){S.erro='Os dados não carregaram. Abra a página de novo em alguns minutos.';render()}},10000);
