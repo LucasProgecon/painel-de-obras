@@ -36,6 +36,13 @@ linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90d
 .hero .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:24px;padding:clamp(20px,3vw,36px);align-items:center}
 .hero.ob .top{grid-template-columns:minmax(0,1fr) auto}
 .hero .leg{margin-top:22px}
+.hero.ob .top{position:relative}.hero.ob .top>*{position:relative}
+.hero.cf .top{padding-top:236px;align-items:end}.hero.cf .anel{margin-top:-70px}
+.hero.ob .top>.fotos{position:absolute;inset:0 0 auto;height:340px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
+.fotos i{position:absolute;top:0;bottom:0;width:calc(33.4% + 48px);background-size:cover;background-position:50% 35%;clip-path:polygon(48px 0,100% 0,calc(100% - 48px) 100%,0 100%)}
+.fotos i:nth-child(1){left:-24px}.fotos i:nth-child(2){left:calc(33.3% - 22px)}.fotos i:nth-child(3){left:calc(66.6% - 20px)}
+.fotos::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a293226,#0a293259)}
+.hero.cf .anel{border-radius:50%;background:radial-gradient(#06191fe6 62%,#06191fb0 72%)}.hero.cf .sub{max-width:46ch;color:#dcebee}.hero.cf h1,.hero.cf .sub{text-shadow:0 1px 10px #06191f}
 .sub{color:#bfd8dc;margin-top:14px;max-width:60ch}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-top:1px solid var(--line);background:#06191fa8}
 .kpis>div{padding:18px clamp(14px,1.8vw,24px);min-width:0}.kpis>div+div{border-left:1px solid var(--line)}
@@ -84,7 +91,7 @@ footer{color:var(--mut);font-size:.9rem;margin-top:28px;max-width:80ch}
 @media(max-width:860px){.hero .top,.grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:1fr 1fr}.kpis>div:nth-child(3){border-left:0}.kpis>div:nth-child(n+3){border-top:1px solid var(--line)}.prev,.duas{grid-template-columns:minmax(0,1fr)}
 .hero.ob .top{grid-template-columns:minmax(0,1fr) 150px;gap:14px}.anel{width:150px}
 .stack thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.stack tr{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;padding:16px 0;border-bottom:1px solid var(--line)}.stack tr:last-child{border:0}.stack td,.stack td.cv{border:0;padding:0;text-align:left;white-space:normal;min-width:0}.stack td:first-child,.stack .w{grid-column:1/-1}.stack td[data-l]::before{content:attr(data-l);display:block;color:var(--mut);font-size:.85rem}}
-@media(max-width:480px){.kpis>div{padding:14px 12px}.kpis dd{font-size:15px}.hero.ob .top{grid-template-columns:minmax(0,1fr)}.anel{width:190px;margin:auto}}
+@media(max-width:480px){.hero.cf .top{padding-top:172px}.hero.cf .anel{margin-top:0}.hero.ob .top>.fotos{height:230px}.fotos i{width:calc(33.4% + 20px);clip-path:polygon(20px 0,100% 0,calc(100% - 20px) 100%,0 100%)}.fotos i:nth-child(1){left:-10px}.fotos i:nth-child(2){left:calc(33.3% - 9px)}.fotos i:nth-child(3){left:calc(66.6% - 8px)}.kpis>div{padding:14px 12px}.kpis dd{font-size:15px}.hero.ob .top{grid-template-columns:minmax(0,1fr)}.anel{width:190px;margin:auto}}
 </style>
 </head>
 <body>
@@ -234,7 +241,8 @@ previsao:['Previsão',o=>{const p=prev(o),c=calc(o);if(!p)return card('Previsão
  h('p',{class:'m',style:'margin-top:20px;max-width:75ch'},`São projeções. Elas dividem os ${pc(100-c.pe)} que faltam pelo ritmo medido, a partir de ${dt(c.fim)}.${o.termino?` O prazo contratual vai até ${dt(o.termino)}.`:''} Não consideram paralisações, aditivos nem mudança de equipe.`))}],
 diario:['Diário de campo',o=>{const d=diaDe(o.id);return[campo(o),card('Registros de campo',d.length?d.map(x=>reg(x)):h('p',{class:'m'},'Nenhum registro ainda.'))]}]};
 
-function obra(o,sec){const c=calc(o),v='Não informado';return[h('section',{class:'hero ob'},h('div',{class:'top'},h('div',null,h('h1',null,o.nome),h('p',{class:'sub'},[o.objeto,o.municipio,situ(o)||semMed(o)].filter(Boolean).join('. ')+'.')),anel(c,o)),
+const FOTOS={itapaje:['itapaje-topografia','itapaje-maquina','itapaje-equipe']};
+function obra(o,sec){const c=calc(o),v='Não informado';const fs=FOTOS[o.id];return[h('section',{class:'hero ob'+(fs?' cf':'')},h('div',{class:'top'},fs&&h('div',{class:'fotos','aria-hidden':'true'},fs.map(f=>h('i',{style:`background-image:url(${f}.webp)`}))),h('div',null,h('h1',null,o.nome),h('p',{class:'sub'},[o.objeto,o.municipio,situ(o)||semMed(o)].filter(Boolean).join('. ')+'.')),anel(c,o)),
  h('dl',{class:'kpis'},o.valor||!o.valorEstimado?kp('Valor do contrato',o.valor?rs(o.valor):v,o.contrato&&'Contrato '+o.contrato):kp('Valor estimado',rs(o.valorEstimado),'Projeto Básico da licitação'),kp('Acumulado total',c?rs(c.acum):semMed(o),c&&(c.fim?pc(c.pe)+' executado':semMed(o))),kp('Saldo do contrato',c?rs(c.saldo):semMed(o),c&&pc(100-c.pe)+' a executar'),o.convenio||!o.licitacao||!c||o.repasse?kp(o.convenio||!o.proposta?'Número do convênio':'Número da proposta',o.convenio||o.proposta||v,o.repasse&&`Repasse de ${rs(o.repasse)}`+(o.repasseData?` em ${dt(o.repasseData)}`:'')):kp('Licitação',o.licitacao))),
  h('nav',{class:'tabs','aria-label':'Informações da obra'},Object.entries(SEC).map(([k,[n]])=>h('a',{href:'#'+o.id+(k==='resumo'?'':'-'+k),'aria-current':k===sec?'page':null},n))),SEC[sec][1](o)]}
 let rota0=null;
