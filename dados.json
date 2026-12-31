@@ -88,6 +88,19 @@
   ],
   "obra": "itapaje"
  },
+ "diario/itapaje-2026-12-30": {
+  "data": "2026-12-30",
+  "fonte": "Diário de obra e checklist do grupo de WhatsApp",
+  "itens": [
+   "Chuva intensa ao longo do dia, com paralisação e atraso dos serviços.",
+   "Movimentação e regularização de material nas NS 96, 98 e 99 no início da manhã, com retroescavadeira e caçamba.",
+   "Acabamento de caixinhas iniciado na NS 102, sem caixinhas concluídas.",
+   "Sem assentamento de rede, poços de visita, ligações, reaterro ou pavimento no dia.",
+   "Equipe de 11 pessoas, com caçamba e retroescavadeira.",
+   "Sem serviço previsto para 31/12, por feriado e folga."
+  ],
+  "obra": "itapaje"
+ },
  "diario/ocara-2026-12-22": {
   "data": "2026-12-22",
   "fonte": "Grupo de WhatsApp",
@@ -390,14 +403,14 @@
    {
     "fonte": "",
     "nivel": "atencao",
-    "texto": "Os registros de campo somam 441 m de rede assentados até 29/12, depois do fechamento da 7ª medição.",
+    "texto": "Os registros de campo somam 441 m de rede assentados até 30/12, depois do fechamento da 7ª medição.",
     "titulo": "Produção de dezembro ainda não medida"
    },
    {
     "fonte": "",
     "nivel": "atencao",
-    "texto": "Os diários de dezembro registram pedregulho, rede de água e chuva reduzindo a produção. Em 28/12 o grupo relata vala mais funda e material duro na NS 111.",
-    "titulo": "Material duro e interferências nas valas"
+    "texto": "Os diários de dezembro registram pedregulho, rede de água e chuva reduzindo a produção. Em 28/12 o grupo relata vala mais funda e material duro na NS 111. Em 30/12 a chuva intensa paralisou os serviços e não houve rede assentada.",
+    "titulo": "Chuva, material duro e interferências nas valas"
    },
    {
     "fonte": "",
@@ -888,9 +901,9 @@
   "valor": 1008783.34
  },
  "painel/coleta": {
-  "em": "2026-12-29T21:12",
+  "em": "2026-12-30T21:12",
   "status": "ok",
-  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe verificados. Só Itapajé teve registro de campo novo, com o checklist diário preenchido. Nenhum grupo da UBS Pacatuba foi encontrado."
+  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe verificados. Só Itapajé teve registro de campo novo, com chuva intensa e serviços paralisados. Nenhum grupo da UBS Pacatuba foi encontrado."
  },
  "producao/itapaje-2026-09": {
   "mes": "2026-09",
