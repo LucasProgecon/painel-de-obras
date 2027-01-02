@@ -910,8 +910,8 @@
  },
  "painel/coleta": {
   "em": "2026-12-31T21:11",
-  "status": "ok",
-  "texto": "Grupos de Ocara, Itapajé e CEU Beberibe verificados, sem registro de campo novo. O diário de obra de Itapajé informa que não houve expediente em 31/12. Nenhum grupo da UBS Pacatuba foi encontrado."
+  "status": "falha",
+  "texto": "Em 01/01/2027, feriado, a leitura dos grupos de WhatsApp não foi possível, porque o navegador estava sem conexão. As mensagens serão lidas na próxima atualização."
  },
  "producao/itapaje-2026-09": {
   "mes": "2026-09",
